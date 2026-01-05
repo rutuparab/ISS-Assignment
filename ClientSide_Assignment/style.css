@@ -1,0 +1,55 @@
+/* Concepts Covered:
+CSS3, Flexbox, Tables, UI Feedback */
+
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+.container {
+    background: white;
+    width: 520px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+#error {
+    color: red;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 6px;
+    text-align: center;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.delete {
+    background: crimson;
+}

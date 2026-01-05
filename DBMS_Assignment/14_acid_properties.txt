@@ -1,0 +1,4 @@
+Atomicity   – ATM cash withdrawal
+Consistency – Account balance rules
+Isolation   – Concurrent users safety
+Durability  – Data persists after crash

@@ -1,0 +1,52 @@
+<!-- Concepts Covered:
+HTML5, Semantic Tags, Forms, Tables, Accessibility -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Registration Portal</h1>
+</header>
+
+<section class="container">
+
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="number" id="age" placeholder="Age">
+
+        <select id="dept">
+            <option value="">Select Department</option>
+            <option>IT</option>
+            <option>CS</option>
+            <option>EXTC</option>
+        </select>
+
+        <button type="submit">Register</button>
+        <p id="error"></p>
+    </form>
+
+    <input type="text" id="search" placeholder="Search by name">
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Name</th><th>Dept</th><th>Email</th><th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+</section>
+
+<script src="validation.js"></script>
+<script src="storage.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+1NF: Atomic attributes, no repeating groups
+2NF: No partial dependency on composite keys
+3NF: No transitive dependency
+
+Enrollment table removes many-to-many redundancy.
